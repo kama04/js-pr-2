@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Search App</title>
+  <link rel="stylesheet" href="./src/style.css" />
+  <script src="https://kit.fontawesome.com/70e7c6ad4f.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div id="container">
+    <h1>Movie Finder</h1>
+
+    <div class="search">
+      <div class="search__group">
+        <label class="search__label-input">Movie title</label>
+        <input type="search" id="search" class="search__input" placeholder="Write name of movie" />
+      </div>
+
+      <div class="search__group">
+        <label class="search__label-input">Year (optional)</label>
+        <input type="number" id="year" class="search__input" placeholder="e.g. 2023" />
+      </div>
+
+      <div class="search__buttons">
+        <button id="search-btn" class="search__button">
+          <i class="fa-solid fa-magnifying-glass"></i> Search
+        </button>
+        <button id="reset-btn" class="reset__button">
+          <i class="fa-solid fa-rotate-left"></i> Reset
+        </button>
+      </div>
+    </div>
+
+    <div class="movies" id="movies-list"></div>
+  </div>
+
+  <script src="./src/index.js"></script>
+</body>
+</html>
+
